@@ -236,7 +236,7 @@
             "name": "vcf-vlan-TZ"
           }
         ],
-        "hostSwitchOperationalMode": "STANDARD"
+        "hostSwitchOperationalMode": "ENS"
       },
       "vmnicsToUplinks": [
         {
